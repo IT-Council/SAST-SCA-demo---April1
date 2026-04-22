@@ -9,6 +9,6 @@ WORKDIR /app
 COPY vsnippet .
 COPY config/supervisord.conf /etc/supervisord.conf
 
-EXPOSE 1337
+#EXPOSE 1337
 
 ENTRYPOINT [ "/usr/bin/supervisord", "-c", "/etc/supervisord.conf" ]
